@@ -51,7 +51,7 @@ IntentHQ (Atreya et al., 2026) contains 5,168 YouTube videos across 23 intent ca
 ## Installation
 
 ```bash
-git clone https://github.com/your-repo-link
+git clone https://github.com/TalakshRabari/BeyondRealvsFake-Towards-Intent-AwareVideoAnalysis
 cd your-repo-name
 pip install -r requirements.txt
 ```
